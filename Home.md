@@ -2,7 +2,7 @@ Welcome to the prismUserGuide wiki!
 
 ** Architecture
 
-[Async Architecture]
+[AsyncArchitecture]
 
 ** Administration
 
