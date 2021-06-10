@@ -1,17 +1,19 @@
 Welcome to the prismUserGuide wiki!
 
-** Architecture
+# User Guide
+
+[How to turn an equation into a model hosted on PRISM] (howtohost)
+
+# Architecture
 
 [Async](AsyncArchitecture)
 
-** Administration
+# Administration
 
-[[Control Panels]]
+[Control Panels](controlPanel)
 
-[[How to build a new model on CapROVER]]
+[How to build a new model on CapROVER](buildModels)
 
-[[API Key Assignment]]
+[API Key Assignment](APIKeys)
 
-** For Users
 
-[[How to turn an equation into a model hosted on PRISM]]
