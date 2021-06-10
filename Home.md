@@ -8,7 +8,7 @@ Welcome to the prismUserGuide wiki!
 
 [How to get access to the platform?](howtogetAPI)
 
-[How to call a model hosted on PRISM?](howtocall)
+[How to acess a model hosted on PRISM?](howtocall)
 
 [How to turn an equation into a model hosted on PRISM?](howtohost)
 
