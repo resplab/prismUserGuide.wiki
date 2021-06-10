@@ -4,6 +4,8 @@ Welcome to the prismUserGuide wiki!
 
 [What is Peer Models PRISM Server?](whatisPrism)
 
+[What are some use cases on the PRISM cloud?](useCases)
+
 [How to get access to the platform](howtogetAPI)
 
 [How to call a model hosted on PRISM](howtocall)
