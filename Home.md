@@ -1,14 +1,20 @@
 Welcome to the prismUserGuide wiki!
 
-# User Guide
+## User Guide
+
+[What is Peer Models PRISM Server?] (whatisPrism)
+
+[How to get access to the platform] (howtogetAPI)
+
+[How to call a model hosted on PRISM] (howtocall)
 
 [How to turn an equation into a model hosted on PRISM] (howtohost)
 
-# Architecture
+## Architecture
 
 [Async](AsyncArchitecture)
 
-# Administration
+## Administration
 
 [Control Panels](controlPanel)
 
