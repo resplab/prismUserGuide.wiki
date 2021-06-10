@@ -28,6 +28,8 @@ Welcome to the prismUserGuide wiki!
 
 ## Administration
 
+[Severs Information](servers)
+
 [Control Panels](controlPanel)
 
 [How to build a new model on CapROVER](buildModels)
