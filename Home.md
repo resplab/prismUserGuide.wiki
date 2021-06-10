@@ -20,6 +20,8 @@ Welcome to the prismUserGuide wiki!
 
 [API Router](apirouter)
 
+[Model Building and Deployment Pipeline](deployment)
+
 [Asynchronous Calls](AsyncArchitecture)
 
 [NLP Component](NLPArchitecture)
