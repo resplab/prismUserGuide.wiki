@@ -36,4 +36,10 @@ Welcome to the prismUserGuide wiki!
 
 [API Key Assignment](APIKeys)
 
+[Access and logs](accessLogs)
 
+[Backup and Disaster Recovery](backupRecovery)
+
+[How to set up a new server?](serverSetup)
+
+[Troubleshooting](troubleshooting)
