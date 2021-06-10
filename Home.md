@@ -17,7 +17,10 @@ Welcome to the prismUserGuide wiki!
 ## Architecture
 
 [Overall Architecture of the Cloud](OverallArchitecture)
-[Async Calls](AsyncArchitecture)
+
+[API Router](apirouter)
+
+[Asynchronous Calls](AsyncArchitecture)
 
 [NLP Component](NLPArchitecture)
 
