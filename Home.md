@@ -6,15 +6,20 @@ Welcome to the prismUserGuide wiki!
 
 [What are some use cases on the PRISM cloud?](useCases)
 
-[How to get access to the platform](howtogetAPI)
+[How to get access to the platform?](howtogetAPI)
 
-[How to call a model hosted on PRISM](howtocall)
+[How to call a model hosted on PRISM?](howtocall)
 
-[How to turn an equation into a model hosted on PRISM](howtohost)
+[How to turn an equation into a model hosted on PRISM?](howtohost)
+
+[Frequently asked questions](FAQ)
 
 ## Architecture
 
-[Async](AsyncArchitecture)
+[Overall Architecture of the Cloud](OverallArchitecture)
+[Async Calls](AsyncArchitecture)
+
+[NLP Component](NLPArchitecture)
 
 ## Administration
 
